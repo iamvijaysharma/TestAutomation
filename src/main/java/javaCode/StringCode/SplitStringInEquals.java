@@ -4,8 +4,8 @@ package main.java.javaCode.StringCode;
 public class SplitStringInEquals {
     public static void main(String[] args) {
         SplitStringInEquals sp = new SplitStringInEquals();
-//        sp.subString();
-        sp.charAT();
+        sp.subString();
+//        sp.charAT();
     }
 
     String s = "Automation Tester For We";
